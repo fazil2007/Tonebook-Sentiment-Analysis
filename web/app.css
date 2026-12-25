@@ -1,0 +1,54 @@
+.Positive {
+  --accent: #14634a;
+  --soft: #def5e9;
+}
+.Neutral {
+  --accent: #515f76;
+  --soft: #e9edf6;
+}
+.Negative {
+  --accent: #b23632;
+  --soft: #ffe0dc;
+}
+#summary {
+  align-content: center;
+}
+#summary .number {
+  font-size: 46px;
+}
+#summary .blank {
+  margin: auto;
+}
+#summary progress {
+  height: 12px;
+}
+#items,
+.foot {
+  margin-top: 21px;
+}
+#filter {
+  max-width: 160px;
+}
+#rows b {
+  width: 60px;
+  text-align: right;
+}
+.foot {
+  max-width: 90ch;
+}
+
+.groups {
+  max-height: 480px;
+  overflow: auto;
+  padding-right: 8px;
+}
+.groups details {
+  margin-top: 14px;
+}
+.groups .meter3 {
+  margin: 7px 0;
+}
+.groups small {
+  display: block;
+  margin-bottom: 12px;
+}

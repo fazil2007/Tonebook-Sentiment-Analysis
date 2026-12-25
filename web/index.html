@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Tonebook · Sentiment Analysis</title>
+    <meta name="theme-color" content="#9a4021" />
+    <link rel="icon" href="./favicon.svg" />
+    <link rel="stylesheet" href="./base.css" />
+    <link rel="stylesheet" href="./app.css" />
+    <link rel="stylesheet" href="./theme.css" />
+  </head>
+  <body
+    data-id="05"
+    style="--brand: #9a4021; --accent: #9a4021; --soft: #fff0da"
+  >
+    <header>
+      <div>
+        <div class="brand">
+          <span class="mark"
+            ><svg class="icon" width="25" height="25">
+              <use href="./icons.svg#messages-square" /></svg></span
+          >Tonebook<small>Sentiment Analysis</small>
+        </div>
+        <div class="row" id="nav">
+          <!--HUB--><button
+            id="appearance"
+            type="button"
+            class="quiet mini"
+            aria-label="Change theme"
+          ></button
+          ><button class="quiet" id="help" aria-label="How to use">
+            <svg class="icon" width="19" height="19" viewBox="0 0 24 24">
+              <use href="./icons.svg#circle-help" /></svg
+            ><span class="helptext">Guide</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main></main>
+    <template id="guide"
+      ><p><b>Version 3.0</b></p>
+      <p>
+        Compare review groups using a second CSV column. See sentiment
+        distributions, mean scores, individual messages and an aggregate CSV.
+      </p>
+      <p><b>More tools</b></p>
+      <p>
+        Import a CSV with a header and choose the review column. Filter by tone,
+        search by word, sort by score or select a frequent word. Export all
+        results or the filtered rows. A sample CSV is included in the ZIP.
+      </p>
+      <p>
+        Use Single text to see the polarity score and sentiment weights. Try
+        “The service was not good.”
+      </p>
+      <p>
+        Switch to Batch and choose Try sample. Review the counts, filter by
+        class, then export all rows.
+      </p>
+      <p>
+        Everything is processed in memory on this device. Uploaded text is not
+        saved by the app.
+      </p></template
+    >
+    <dialog></dialog>
+    <div role="status" id="notice" hidden></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
